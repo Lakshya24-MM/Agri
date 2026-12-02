@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#125e29">
+  <title>AgriEquip Hub – Farm equipment for rent or sale near you</title>
+  <meta name="description" content="Hyper-local Buy/Rent marketplace for farm equipment in Marathi, Hindi and English.">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🚜</text></svg>">
+  <link rel="stylesheet" href="/css/styles.css">
+</head>
+<body>
+  <a class="skip" href="#app">Skip to content</a>
+  <header class="topbar">
+    <div class="topbar-in">
+      <a href="#/" class="brand" aria-label="AgriEquip Hub">
+        <span class="brand-badge">
+          <svg viewBox="0 0 24 24" aria-hidden="true">
+            <path d="M12 20v-8M12 12c0-4.5 3-7 7-7 0 4.5-2.5 7-7 7zM12 14c0-3.5-2.5-6-6-6 0 3.5 2 6 6 6z" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+          </svg>
+        </span>
+        <span class="brand-txt">
+          <strong>AgriEquip Hub</strong>
+          <small id="brand-sub">Farm work, made easier.</small>
+        </span>
+      </a>
+      <div class="top-right">
+        <nav id="nav" aria-label="Main"></nav>
+        <div id="side-user"></div>
+        <select id="lang" aria-label="Language">
+          <option value="en">English</option>
+          <option value="hi">हिन्दी</option>
+          <option value="mr">मराठी</option>
+        </select>
+      </div>
+    </div>
+  </header>
+  <main id="app" aria-live="polite"></main>
+  <footer class="footer"><span id="footer-text"></span></footer>
+  <div id="tray" class="tray" hidden></div>
+  <div id="toast" role="status"></div>
+  <dialog id="dlg" class="dlg"></dialog>
+  <script type="module" src="/js/app.js"></script>
+</body>
+</html>
